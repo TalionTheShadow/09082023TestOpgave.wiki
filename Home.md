@@ -26,14 +26,10 @@ namespace TestProgram
             // Hvis at return typen ikke er void, kan methoden return en value, og det stoppe execution af methoden. 
                 return _input.Length;
             }
-           static int Dcount ()
-            {
-                
-            }
         }
         static void Main(string[] args)
             // Main er entry point til programmets kode.
         {
         }
     }
-} 
+}
